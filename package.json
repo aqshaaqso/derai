@@ -1,7 +1,8 @@
 {
-  "name": "derai-party-demo",
+  "name": "derai-platform",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "description": "DERAI — Platform multi-tenant pemantauan dan analisis percakapan publik (17 fitur MVP sesuai Rencana Kerja 2027)",
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5175",
